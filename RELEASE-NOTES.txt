@@ -1,7 +1,0 @@
-Santa Elena 1.2.1
-
-Tickets de 80 mm con 2 mm interiores a cada lado y alto ajustado al contenido.
-Mantiene la selección separada de impresoras de Ventas y de Agenda/Intenciones.
-Los nuevos reportes y avisos parroquiales se cargan desde el sistema compartido.
-
-Windows actualiza al cerrar. En Mac descarga el instalador manualmente mientras no haya firma de Apple.
